@@ -1,0 +1,13 @@
+{
+"name": "mi-tienda-juegos",
+"version": "1.0.0",
+"description": "Catálogo de videojuegos usando Tailwind CLI v4 y Vanilla JS",
+"scripts": {
+"build:css": "tailwindcss -i ./src/input.css -o ./public/output.css --minify",
+"watch:css": "tailwindcss -i ./src/input.css -o ./public/output.css --watch",
+"start": "npx http-server public -p 5173"
+},
+"devDependencies": {
+"tailwindcss": "^4.1.0"
+}
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>EpicPlay - Tienda de juegos (demo)</title>
+		<link rel="stylesheet" href="./styles.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<div class="logo">EpicPlay</div>
+				<div class="search-wrap">
+					<input id="searchInput" placeholder="Buscar juegos, colecciones..." />
+				</div>
+				<nav class="controls">
+					<select id="storeFilter">
+						<option value="">Todas las tiendas</option>
+						<option value="1">Steam</option>
+						<option value="3">GOG</option>
+						<option value="7">Epic</option>
+						<option value="11">Humble</option>
+					</select>
+					<select id="sortSelect">
+						<option value="">Ordenar</option>
+						<option value="salePrice_asc">Oferta ↑</option>
+						<option value="salePrice_desc">Oferta ↓</option>
+					</select>
+				</nav>
+			</div>
+		</header>
+
+		<main class="container main">
+			<div id="indicators" class="indicators">
+				<div id="loading" class="hidden">Cargando...</div>
+				<div id="error" class="hidden error">Error al cargar los datos.</div>
+			</div>
+
+			<section id="gamesGrid" class="games-grid" aria-live="polite"></section>
+
+			<div class="load-more-wrap">
+				<button id="loadMoreBtn" class="btn">Ver más</button>
+			</div>
+		</main>
+
+		<div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+			<div class="modal-panel">
+				<button id="modalClose" class="modal-close" aria-label="Cerrar">✕</button>
+				<div id="modalContent"></div>
+			</div>
+		</div>
+
+		<footer class="site-footer">
+			<div class="container">Demo de tienda — Hecho con API pública de CheapShark</div>
+		</footer>
+
+		<script src="./script.js" type="module"></script>
+	</body>
+</html>
